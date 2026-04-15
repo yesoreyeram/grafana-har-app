@@ -1,0 +1,32 @@
+{
+  "type": "app",
+  "name": "HAR File Viewer",
+  "id": "yesoreyeram-har-app",
+  "info": {
+    "keywords": ["har", "http", "archive", "network"],
+    "description": "View and analyze HTTP Archive (HAR) files",
+    "author": {
+      "name": "Sriramajeyam Sugumaran"
+    },
+    "logos": {
+      "small": "img/logo.svg",
+      "large": "img/logo.svg"
+    },
+    "version": "%VERSION%",
+    "updated": "%TODAY%"
+  },
+  "includes": [
+    {
+      "type": "page",
+      "name": "HAR Viewer",
+      "path": "/a/yesoreyeram-har-app/har-viewer",
+      "role": "Viewer",
+      "addToNav": true,
+      "defaultNav": true
+    }
+  ],
+  "dependencies": {
+    "grafanaDependency": ">=10.0.0",
+    "plugins": []
+  }
+}
